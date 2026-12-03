@@ -54,7 +54,7 @@
 
   <main class="min-h-screen w-full bg-amber-100">
 
-    <section class=" w-full justify-center items-center">
+    <section id="top" class=" w-full justify-center items-center">
 
       <div class="flex flex-row justify-centre items-center max-md:flex-col gap-6 p-4">
          <img class="justify-centre items-end rounded-3xl  w-full md:w-1/2 h-auto md:h-[70vh] max-md:w-full "
@@ -66,15 +66,16 @@
           <p class="font-normal text-amber-900">At Warmth, we believe that no woman should have to defend rights alone.
             Together, we offer support, help, and a platform for their voices, so that their courage is met with
             solidarity and their work can continue to inspire lasting change in their communities.</p>
-          <button
-            class=" flex items-center gap-4 justify-center font-bold bg-orange-500 rounded  shadow-gray-200 p-3 cursor-pointer hover:bg-white hover:ease-in hover:scale-95 hover:text-gray-800">More
-            about it
-            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="17" fill="currentColor" class="bi bi-arrow-down"
-              viewBox="0 0 16 16">
-              <path fill-rule="evenodd"
-                d="M8 1a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L7.5 13.293V1.5A.5.5 0 0 1 8 1" />
-            </svg>
-          </button>
+          <a 
+  href="#bottom"
+  class="inline-flex items-center gap-4 justify-center font-bold bg-orange-500 rounded shadow-gray-200 p-3 cursor-pointer hover:bg-white hover:ease-in hover:scale-95 hover:text-gray-800"
+>
+  More about it
+  <svg xmlns="http://www.w3.org/2000/svg" width="30" height="17" fill="currentColor" class="bi bi-arrow-down" viewBox="0 0 16 16">
+    <path fill-rule="evenodd" d="M8 1a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L7.5 13.293V1.5A.5.5 0 0 1 8 1" />
+  </svg>
+</a>
+
         </div>
        
       </div>
@@ -121,7 +122,7 @@
 
         </section>
 
-        <section class="w-full justify-center items-center p-10 ">
+        <section class="w-full justify-center items-center p-5 ">
 
       <div class="flex flex-row justify-center items-center max-md:flex-col gap-6 p-4 bg-amber-300">
          <img class="justify-centre items-end rounded-full w-full md:w-1/2 h-auto md:h-[70vh] max-md:w-full "
@@ -171,6 +172,42 @@
 
     
 </section>
+
+
+
+<section id="bottom" class="bg-amber-100 flex flex-col md:flex-row justify-center items-center p-4 md:p-0">
+  <img 
+    class="flex p-4 w-full max-w-md md:w-auto md:max-w-none md:flex-row md:justify-center md:items-center object-cover" 
+    src="/public/images/télécharger (1).jpg" 
+    alt="Warmth community"
+  >
+  
+  <div class="flex flex-col px-4 md:px-0">
+    <h1 class="flex justify-center items-center font-bold text-4xl sm:text-6xl md:text-[5rem] text-center leading-tight mb-4">
+      Be part of Warmth
+    </h1>
+    
+    <p class="mb-6">
+      Warmth is a newsletter, a place for events, and a home for stories, all built around people who believe that kindness, courage, and shared voices can change lives. You don't have to do everything to belong. You just have to find the way that feels right for you. You can come to one of our events, in person or online, and meet people who care about the same things you do. Our panels, talks, and gatherings are open to everyone, whether you come to learn, to listen, or to speak. You can shop with us. Every T-shirt, cap, and tote bag in our shop carries the lotus, our symbol of strength and renewal, and every purchase supports our work. Wearing it or carrying it is a small way of showing that you stand with us. You can share your story. Your experience might be exactly what someone else needs to read today. You decide how much to share, and we will always treat your words with respect. Or you can subscribe to our newsletter. Every issue brings you new stories, upcoming events, and updates on the difference our community is making, straight to your inbox, with no pressure and no commitment. However you choose to join, you are welcome here. Every visit, every purchase, every story, and every subscription helps Warmth grow stronger.
+    </p>
+    
+    <div class="flex flex-col sm:flex-row justify-around gap-5">
+     <a 
+  href="public/pages/joinit.html#getnow"
+  class="inline-block text-center bg-[#00ffff] p-4 rounded-[10px] font-extrabold transition-transform duration-200 hover:scale-110 hover:bg-[#0000ff] hover:text-black"
+>
+  Join the community
+</a>
+    <a 
+  href="#top"
+  class="inline-block text-center bg-[#00ffff] p-4 rounded-[10px] font-extrabold transition-transform duration-200 hover:scale-110 hover:bg-[#0000ff] hover:text-black"
+>
+  Subscribe to the newsletter
+</a>
+    </div>
+  </div>
+</section>
+
 
   </main>
 
