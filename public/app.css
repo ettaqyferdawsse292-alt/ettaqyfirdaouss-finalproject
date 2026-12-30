@@ -1,4 +1,197 @@
+ .warmth-donation-section {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
 
+.warmth-donation-card {
+  max-width: 42rem;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border: 1px solid rgba(231, 229, 228, 0.85);
+  border-radius: 1.5rem;
+  padding: 2.5rem;
+  box-shadow: 0 1px 3px rgba(28, 25, 23, 0.06);
+  color: #292524;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  box-sizing: border-box;
+}
 
-    
+.warmth-donation-card *,
+.warmth-donation-card *::before,
+.warmth-donation-card *::after {
+  box-sizing: inherit;
+}
 
+.warmth-donation-header {
+  margin-bottom: 2rem;
+}
+
+.warmth-donation-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1c1917;
+  line-height: 1.2;
+  margin: 0 0 0.5rem 0;
+}
+
+.warmth-donation-subtitle {
+  font-size: 1rem;
+  color: #57534e;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.warmth-donation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.warmth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.warmth-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #44403c;
+}
+
+.warmth-frequency-group {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+  background-color: #f5f5f4;
+  padding: 0.35rem;
+  border-radius: 0.85rem;
+}
+
+.warmth-freq-option,
+.warmth-amount-option {
+  cursor: pointer;
+  user-select: none;
+}
+
+.warmth-freq-option input,
+.warmth-amount-option input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.warmth-freq-option span {
+  display: block;
+  text-align: center;
+  padding: 0.6rem 1rem;
+  border-radius: 0.65rem;
+  font-size: 0.925rem;
+  font-weight: 600;
+  color: #57534e;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.warmth-freq-option input:checked + span {
+  background-color: #ffffff;
+  color: #1c1917;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.warmth-amount-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .warmth-amount-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.warmth-amount-option span {
+  display: block;
+  text-align: center;
+  padding: 0.75rem 0.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid #fde68a;
+  background-color: rgba(254, 243, 199, 0.55);
+  color: #78350f;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.warmth-amount-option span:hover {
+  background-color: #fef3c7;
+}
+
+.warmth-amount-option input:checked + span {
+  background-color: #b45309;
+  border-color: #b45309;
+  color: #fffbeb;
+}
+
+.warmth-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .warmth-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.warmth-input {
+  width: 100%;
+  padding: 0.75rem 0.95rem;
+  border-radius: 0.75rem;
+  border: 1px solid #d6d3d1;
+  background-color: #fafaf9;
+  color: #1c1917;
+  font-size: 0.95rem;
+  font-family: inherit;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.warmth-input::placeholder {
+  color: #a8a29e;
+}
+
+.warmth-input:focus {
+  outline: none;
+  background-color: #ffffff;
+  border-color: #b45309;
+  box-shadow: 0 0 0 3px rgba(180, 83, 9, 0.16);
+}
+
+textarea.warmth-input {
+  resize: vertical;
+}
+
+.warmth-submit-btn {
+  width: 100%;
+  padding: 0.9rem 1.5rem;
+  border: none;
+  border-radius: 0.75rem;
+  background-color: #b45309;
+  color: #fffbeb;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.warmth-submit-btn:hover {
+  background-color: #292524;
+}
+
+.warmth-submit-btn:active {
+  transform: scale(0.98);
+}

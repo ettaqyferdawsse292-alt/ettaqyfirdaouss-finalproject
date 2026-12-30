@@ -9,13 +9,14 @@
 <link rel="stylesheet" href="./public/app.css">
 </head>
 
+
 <body>
 
-<header class="py-3 px-3 bg-mist-200">
-  <nav class="flex flex-col md:flex-row flex-wrap items-center justify-evenly gap-4 md:gap-0">
+<header class="py-3.5 px-6 bg-stone-100/95 backdrop-blur-sm border-b border-stone-200/80 sticky top-0 z-50">
+  <nav class="max-w-7xl mx-auto flex flex-col md:flex-row flex-wrap items-center justify-between gap-4 md:gap-0">
     <input type="checkbox" id="logo-toggle" class="peer hidden" />
 
-    <label for="logo-toggle" class="flex flex-row items-center gap-1 cursor-pointer">
+    <label for="logo-toggle" class="flex flex-row items-center gap-1.5 cursor-pointer select-none">
       <div>
         <svg class="h-10 w-10" viewBox="0 0 64 64" xmlns="http://w3.org">
           <path d="M32 52C18 54 8 48 4 38c10-2 20 2 28 14Z" fill="#e6a96b" />
@@ -25,191 +26,127 @@
           <path d="M32 52C22 42 22 24 32 10c10 14 10 32 0 42Z" fill="#4a1d00" />
         </svg>
       </div>
-      <h6 class="font-semibold text-2xl text-orange-500">
-        <span class="text-amber-900">W</span>armth
+      <h6 class="font-semibold text-2xl text-amber-700">
+        <span class="text-stone-900">W</span>armth
       </h6>
     </label>
 
-    <div class="hidden peer-checked:flex md:flex flex-col md:flex-row items-center gap-5 text-amber-950">
-      <a href="../../index.html" class="font-bold hover:scale-90 active:text-gray-600 visited:text-amber-800">Newslettere</a>
-      <a href="/public/pages/joinit.html" class="font-bold hover:scale-90 active:text-gray-600 visited:text-amber-800">Get involved</a>
-      <a href="/public/pages/donation.html" class="font-bold hover:scale-90 active:text-gray-600 visited:text-amber-800">Shop & Support</a>
+    <div class="hidden peer-checked:flex md:flex flex-col md:flex-row items-center gap-7 text-stone-700">
+      <a href="../../index.html" class="font-semibold hover:text-amber-700 transition">Newsletter</a>
+      <a href="/public/pages/joinit.html" class="font-semibold hover:text-amber-700 transition">Get involved</a>
     </div>
 
-    <div class="flex flex-row items-center gap-6">
-      <div class="hover:scale-90 cursor-pointer">
-        <svg class="h-10 w-10" viewBox="0 0 64 64" fill="none" stroke="#c2571a" stroke-width="5" stroke-linecap="round">
-          <g transform="rotate(-45 32 32)">
-            <circle cx="32" cy="24" r="16" />
-            <path d="M32 40v18M23 50h18" />
-            <path d="M23 24a9 9 0 0 1 9-9" stroke="#e6a96b" stroke-width="3" />
-          </g>
-        </svg>
+    <div class="flex flex-row items-center gap-5">
+      <div class="flex items-center">
+        <input type="checkbox" id="search-toggle" class="peer hidden" />
+        <input type="text" placeholder="Search..." class="w-0 opacity-0 pointer-events-none peer-checked:w-32 sm:peer-checked:w-48 peer-checked:opacity-100 peer-checked:pointer-events-auto peer-checked:px-3 peer-checked:mr-2 py-1.5 text-sm rounded-lg border border-stone-300 bg-white text-stone-800 focus:outline-none focus:border-amber-600 transition-all duration-300" />
+        <label for="search-toggle" class="hover:scale-95 peer-checked:rotate-45 transition-transform duration-300 cursor-pointer shrink-0">
+          <svg class="h-9 w-9" viewBox="0 0 64 64" fill="none" stroke="#c2571a" stroke-width="5" stroke-linecap="round">
+            <g transform="rotate(-45 32 32)">
+              <circle cx="32" cy="24" r="16" />
+              <path d="M32 40v18M23 50h18" />
+              <path d="M23 24a9 9 0 0 1 9-9" stroke="#e6a96b" stroke-width="3" />
+            </g>
+          </svg>
+        </label>
       </div>
-      <a class="font-mono bg-orange-500 rounded shadow-gray-200 p-3 cursor-pointer hover:bg-white hover:ease-in hover:scale-95 hover:text-gray-800">DONATE</a>
+      <a href="/public/pages/donation.html" class="font-mono text-sm font-semibold bg-amber-700 text-amber-50 rounded-lg px-4 py-2.5 cursor-pointer hover:bg-stone-800 transition">DONATE</a>
     </div>
   </nav>
 </header>
 
+<main class="min-h-screen w-full bg-orange-50/40 text-stone-800">
 
-  <main class="min-h-screen w-full bg-amber-100">
+  <section id="top" class="max-w-7xl mx-auto px-6 pt-12 pb-8">
+    <div class="flex flex-row justify-center items-center max-md:flex-col gap-10 p-8 md:p-12 bg-white border border-stone-200/70 rounded-3xl shadow-xs">
+      <img class="rounded-3xl w-full md:w-1/2 h-auto md:h-[65vh] object-cover" src="./public/images/image.png">
 
-    <section id="top" class=" w-full justify-center items-center">
-
-      <div class="flex flex-row justify-centre items-center max-md:flex-col gap-6 p-4">
-         <img class="justify-centre items-end rounded-3xl  w-full md:w-1/2 h-auto md:h-[70vh] max-md:w-full "
-          src="./public/images/image.png">
-
-        <div class=" flex flex-col gap-3 w-full md:w-1/2">
-          <h1 class="justify-centre items-start font-medium text-6xl md:text-6xl text-amber-950">Women human right
-            defenders </h1>
-          <p class="font-normal text-amber-900">At Warmth, we believe that no woman should have to defend rights alone.
-            Together, we offer support, help, and a platform for their voices, so that their courage is met with
-            solidarity and their work can continue to inspire lasting change in their communities.</p>
-          <a 
-  href="#bottom"
-  class="inline-flex items-center gap-4 justify-center font-bold bg-orange-500 rounded shadow-gray-200 p-3 cursor-pointer hover:bg-white hover:ease-in hover:scale-95 hover:text-gray-800"
->
-  More about it
-  <svg xmlns="http://www.w3.org/2000/svg" width="30" height="17" fill="currentColor" class="bi bi-arrow-down" viewBox="0 0 16 16">
-    <path fill-rule="evenodd" d="M8 1a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L7.5 13.293V1.5A.5.5 0 0 1 8 1" />
-  </svg>
-</a>
-
-        </div>
-       
+      <div class="flex flex-col items-start gap-4 w-full md:w-1/2">
+        <h1 class="font-bold text-5xl md:text-6xl text-stone-900 leading-tight">Women human right defenders</h1>
+        <p class="font-normal text-lg text-stone-600 leading-relaxed">At Warmth, we believe that no woman should have to defend rights alone. Together, we offer support, help, and a platform for their voices, so that their courage is met with solidarity and their work can continue to inspire lasting change in their communities.</p>
+        <a 
+          href="#bottom"
+          class="inline-flex items-center gap-3 justify-center font-semibold bg-amber-700 text-amber-50 rounded-xl px-6 py-3.5 cursor-pointer hover:bg-stone-800 hover:scale-95 transition"
+        >
+          More about it
+          <svg xmlns="http://w3.org" width="24" height="17" fill="currentColor" class="bi bi-arrow-down" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M8 1a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L7.5 13.293V1.5A.5.5 0 0 1 8 1" />
+          </svg>
+        </a>
       </div>
-      <div>
-
-</section>
-          <section class=" flex flex-row p-10 ">
-
-
-          <div class=" gap-6 px-4 py-12 flex flex-row max-md:flex-wrap ">
-            <div
-              class=" border border-gray-200 rounded-2xl bg-amber-950 p-6 hover:-translate-y-1 w-full max-w-sm md:w-full flex-wrap justify-center">
-              <img class="flex rounded items-center justify-center w-full h-50 "
-                src=".//public/images/Screenshot 2026-11-26 154405.png">
-   <blockquote cite="https://www.nobelprize.org/student-learning-resources-the-fight-for-human-rights-malala-yousafzai/" class="font-medium text-amber-50 hover:underline">
-  <a href="https://www.nobelprize.org/student-learning-resources-the-fight-for-human-rights-malala-yousafzai/" target="_blank" rel="noopener noreferrer">
-    <p>Malala Yousafzai grew up in the Swat Valley of northern Pakistan. When the Taliban took power in the area, they banned girls from going to school, destroyed schools and silenced all dissidents with violence.</p>
-  </a>
-</blockquote>
-
-             
-            </div>
-            <div
-              class=" border border-gray-200 rounded-2xl bg-orange-600 p-6 hover:-translate-y-1 w-full max-w-sm md:w-full">
-              <img class="flex rounded items-center justify-center w-full h-50"
-                src=".//public/images/Screenshot 2026-11-26 154643.png">
-              <blockquote hre="#" class="font-medium  text-amber-50 hover:underline">what are the challenges you face as a
-                woman in sociaty ? <br>
-                story telling and an open discussion
-              </blockquote>
-            </div>
-            <div
-              class=" border border-gray-200 rounded-2xl bg-green-950 p-6 hover:-translate-y-1 w-full max-w-sm md:w-full">
-              <img class="flex rounded items-center justify-center w-full h-50"
-                src=".//public/images/Screenshot 2026-11-26 154529.png">
-           <blockquote cite="https://un.org" class="font-medium text-amber-50 hover:underline">
-  <a href="https://un.org" target="_blank" rel="noopener noreferrer">
-    They are not just marching. They are defending every woman's right to live in safety, dignity, and freedom. 25 November is a reminder that silence is not an option.
-  </a>
-</blockquote>
-
-            </div>
-          </div>
-
-        </section>
-
-        <section class="w-full justify-center items-center p-5 ">
-
-      <div class="flex flex-row justify-center items-center max-md:flex-col gap-6 p-4 bg-amber-300">
-         <img class="justify-centre items-end rounded-full w-full md:w-1/2 h-auto md:h-[70vh] max-md:w-full "
-          src="./public/images/image-85.png.webp">
-
-        <div class=" flex flex-col gap-3 w-full md:w-1/2 hover:-translate-y-1">
-          <h1 class="justify-centre items-start font-medium text-6xl md:text-6xl text-amber-950">Be the warmth someone needs</h1>
-          <blockquote class="font-normal text-amber-900">At Warmth, we believe that no one should face hardship alone. Through our donation movement, every contribution, big or small, becomes a lifeline for families and individuals in need. Together, we provide food, shelter, and essential support, so that dignity is restored and hope is never out of reach. Join us and be part of a community where generosity turns into real, lasting change.</blockquote>
-
-
-          <button class=" flex items-center gap-4 justify-center font-bold bg-orange-500 rounded  shadow-gray-200 p-3 cursor-pointer hover:bg-white hover:ease-in hover:scale-95 hover:text-gray-800">Learn more</button>
-        </div>
-       
-      </div>
-    
-
-            <div class="flex flex-row justify-centre items-center max-md:flex-col gap-6 p-4 bg-blue-950">
-         <img class="justify-centre items-end rounded-full  w-full md:w-1/2 h-auto md:h-[70vh] max-md:w-full "
-          src="./public/images/Screenshot 2026-11-26 154108.png">
-
-        <div class=" flex flex-col gap-3 w-full md:w-1/2 hover:-translate-y-1">
-          <h1 class="justify-centre items-start font-medium text-6xl md:text-6xl text-amber-50">Movements</h1>
-          <blockquote class="font-normal text-blue-200 ">Women human rights defenders have long marched at the forefront of the struggle for justice and equality, from the suffragettes and the Mothers of the Plaza de Mayo to the "Woman, Life, Freedom" movement and #MeToo. They turn streets into spaces of hope and change, while also documenting injustice, supporting those in need, and working to improve laws. Even when the path is difficult, they keep moving forward with courage, showing that lasting change is built through unity and perseverance.</blockquote>
-
-
-      <a href="https://www.ohchr.org/en/women/women-human-rights-defenders" class="flex items-center gap-4 justify-center font-bold bg-orange-500 rounded shadow-gray-200 p-3 cursor-pointer hover:bg-white hover:ease-in hover:scale-95 hover:text-gray-800">Learn more</a>
-        </div>
-       
-      </div>
-
-            <div class="flex flex-row justify-centre items-center max-md:flex-col gap-6 p-4 bg-green-900">
-         <img class="justify-centre items-end rounded-full  w-full md:w-1/2 h-auto md:h-[70vh] max-md:w-full "
-          src="./public/images/téléchargement.jpg">
-
-        <div class=" flex flex-col gap-3 w-full md:w-1/2 hover:-translate-y-1">
-          <h1 class="justify-centre items-start font-medium text-6xl md:text-6xl text-amber-400">Awards and appreciation</h1>
-       <blockquote class="font-normal text-yellow-600">
-  Awards and appreciation: For Women Human Rights Defenders Day 2025, the Dutch Ministry of Foreign Affairs highlighted several defenders nominated for the Human Rights Tulip, including Colombia's Tejido Mujer, represented by Yohana Conda.
-</blockquote>
-<a href="https://www.government.nl/latest/weblogs/the-work-of-the-ministry-of-foreign-affairs/2025/women-human-rights-defenders-day-2025" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-4 justify-center font-bold bg-orange-500 rounded shadow-gray-200 p-3 cursor-pointer hover:bg-white hover:ease-in hover:scale-95 hover:text-gray-800">
-  Learn more
-</a>
-
-       
-      </div>
-
-
-    
-</section>
-
-
-
-<section id="bottom" class="bg-amber-100 flex flex-col md:flex-row justify-center items-center p-4 md:p-0">
-  <img 
-    class="flex p-4 w-full max-w-md md:w-auto md:max-w-none md:flex-row md:justify-center md:items-center object-cover" 
-    src="/public/images/télécharger (1).jpg" 
-    alt="Warmth community"
-  >
-  
-  <div class="flex flex-col px-4 md:px-0">
-    <h1 class="flex justify-center items-center font-bold text-4xl sm:text-6xl md:text-[5rem] text-center leading-tight mb-4">
-      Be part of Warmth
-    </h1>
-    
-    <p class="mb-6">
-      Warmth is a newsletter, a place for events, and a home for stories, all built around people who believe that kindness, courage, and shared voices can change lives. You don't have to do everything to belong. You just have to find the way that feels right for you. You can come to one of our events, in person or online, and meet people who care about the same things you do. Our panels, talks, and gatherings are open to everyone, whether you come to learn, to listen, or to speak. You can shop with us. Every T-shirt, cap, and tote bag in our shop carries the lotus, our symbol of strength and renewal, and every purchase supports our work. Wearing it or carrying it is a small way of showing that you stand with us. You can share your story. Your experience might be exactly what someone else needs to read today. You decide how much to share, and we will always treat your words with respect. Or you can subscribe to our newsletter. Every issue brings you new stories, upcoming events, and updates on the difference our community is making, straight to your inbox, with no pressure and no commitment. However you choose to join, you are welcome here. Every visit, every purchase, every story, and every subscription helps Warmth grow stronger.
-    </p>
-    
-    <div class="flex flex-col sm:flex-row justify-around gap-5">
-     <a 
-  href="public/pages/joinit.html#getnow"
-  class="inline-block text-center bg-[#00ffff] p-4 rounded-[10px] font-extrabold transition-transform duration-200 hover:scale-110 hover:bg-[#0000ff] hover:text-black"
->
-  Join the community
-</a>
-    <a 
-  href="#top"
-  class="inline-block text-center bg-[#00ffff] p-4 rounded-[10px] font-extrabold transition-transform duration-200 hover:scale-110 hover:bg-[#0000ff] hover:text-black"
->
-  Subscribe to the newsletter
-</a>
     </div>
-  </div>
-</section>
+  </section>
+
+  <section class="max-w-7xl mx-auto px-6 py-10">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="border border-stone-200/80 rounded-2xl bg-stone-800 p-6 hover:-translate-y-1 transition shadow-xs flex flex-col gap-4">
+        <img class="rounded-xl w-full h-52 object-cover" src=".//public/images/Screenshot 2026-11-26 154405.png">
+        <blockquote cite="https://nobelprize.org" class="font-normal text-stone-100 leading-relaxed hover:underline">
+          <a href="https://nobelprize.org" target="_blank" rel="noopener noreferrer">
+            <p>Malala Yousafzai grew up in the Swat Valley of northern Pakistan. When the Taliban took power in the area, they banned girls from going to school, destroyed schools and silenced all dissidents with violence.</p>
+          </a>
+        </blockquote>
+      </div>
+
+      <div class="border border-stone-200/80 rounded-2xl bg-amber-800 p-6 hover:-translate-y-1 transition shadow-xs flex flex-col gap-4">
+        <img class="rounded-xl w-full h-52 object-cover" src=".//public/images/Screenshot 2026-11-26 154643.png">
+        <blockquote hre="#" class="font-normal text-amber-50 leading-relaxed">
+          what are the challenges you face as a woman in sociaty ? <br>
+          story telling and an open discussion
+        </blockquote>
+      </div>
+
+      <div class="border border-stone-200/80 rounded-2xl bg-teal-900 p-6 hover:-translate-y-1 transition shadow-xs flex flex-col gap-4">
+        <img class="rounded-xl w-full h-52 object-cover" src=".//public/images/Screenshot 2026-11-26 154529.png">
+        <blockquote cite="https://un.org" class="font-normal text-teal-50 leading-relaxed hover:underline">
+          <a href="https://un.org" target="_blank" rel="noopener noreferrer">
+            They are not just marching. They are defending every woman's right to live in safety, dignity, and freedom. 25 November is a reminder that silence is not an option.
+          </a>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-7xl mx-auto px-6 py-10 space-y-12 pb-24">
+    <div class="sticky top-24 z-10 flex flex-row justify-center items-center max-md:flex-col gap-10 p-8 md:p-12 rounded-3xl bg-amber-100 border border-amber-200 shadow-lg">
+      <img class="rounded-full w-full max-w-md aspect-square object-cover shadow-xs" src="./public/images/image-85.png.webp">
+
+      <div class="flex flex-col items-start gap-4 w-full md:w-1/2">
+        <h1 class="font-bold text-4xl md:text-5xl text-stone-900">Be the warmth someone needs</h1>
+        <blockquote class="font-normal text-stone-700 leading-relaxed">At Warmth, we believe that no one should face hardship alone. Through our donation movement, every contribution, big or small, becomes a lifeline for families and individuals in need. Together, we provide food, shelter, and essential support, so that dignity is restored and hope is never out of reach. Join us and be part of a community where generosity turns into real, lasting change.</blockquote>
+        <button class="inline-flex items-center gap-3 justify-center font-semibold bg-amber-700 text-amber-50 rounded-xl px-6 py-3 cursor-pointer hover:bg-stone-800 hover:scale-95 transition">Learn more</button>
+      </div>
+    </div>
+
+    <div class="sticky top-28 z-20 flex flex-row justify-center items-center max-md:flex-col gap-10 p-8 md:p-12 rounded-3xl bg-slate-800 border border-slate-700 shadow-xl">
+      <img class="rounded-full w-full max-w-md aspect-square object-cover shadow-xs" src="./public/images/Screenshot 2026-11-26 154108.png">
+
+      <div class="flex flex-col items-start gap-4 w-full md:w-1/2">
+        <h1 class="font-bold text-4xl md:text-5xl text-stone-50">Movements</h1>
+        <blockquote class="font-normal text-slate-200 leading-relaxed">Women human rights defenders have long marched at the forefront of the struggle for justice and equality, from the suffragettes and the Mothers of the Plaza de Mayo to the "Woman, Life, Freedom" movement and #MeToo. They turn streets into spaces of hope and change, while also documenting injustice, supporting those in need, and working to improve laws. Even when the path is difficult, they keep moving forward with courage, showing that lasting change is built through unity and perseverance.</blockquote>
+        <a href="https://ohchr.org" class="inline-flex items-center gap-3 justify-center font-semibold bg-amber-700 text-amber-50 rounded-xl px-6 py-3 cursor-pointer hover:bg-stone-100 hover:text-slate-900 hover:scale-95 transition">Learn more</a>
+      </div>
+    </div>
+
+    <div class="sticky top-32 z-30 flex flex-row justify-center items-center max-md:flex-col gap-10 p-8 md:p-12 rounded-3xl bg-teal-900 border border-teal-800 shadow-2xl">
+      <img class="rounded-full w-full max-w-md aspect-square object-cover shadow-xs" src="./public/images/téléchargement.jpg">
+
+      <div class="flex flex-col items-start gap-4 w-full md:w-1/2">
+        <h1 class="font-bold text-4xl md:text-5xl text-amber-200">Awards and appreciation</h1>
+        <blockquote class="font-normal text-teal-50 leading-relaxed">
+          Awards and appreciation: For Women Human Rights Defenders Day 2025, the Dutch Ministry of Foreign Affairs highlighted several defenders nominated for the Human Rights Tulip, including Colombia's Tejido Mujer, represented by Yohana Conda.
+        </blockquote>
+        <a href="https://government.nl" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 justify-center font-semibold bg-amber-700 text-amber-50 rounded-xl px-6 py-3 cursor-pointer hover:bg-stone-100 hover:text-teal-950 hover:scale-95 transition">
+          Learn more
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
 
 
-  </main>
+ 
 
  <footer class="bg-black text-white flex flex-col sm:flex-row justify-around items-start gap-8 p-10">
 
